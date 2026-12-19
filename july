@@ -1,0 +1,17 @@
+public class ArrayLoopExample {
+    public static void main(String[] args) {
+        // 1. Array with Enhanced For-Loop
+        String[] languages = {"Java", "Python", "C++", "JavaScript"};
+        
+        System.out.println("Languages:");
+        for (String lang : languages) {
+            System.out.println("- " + lang);
+        }
+
+        // 2. Standard For-Loop
+        System.out.println("\nCounting to 5:");
+        for (int i = 1; i <= 5; i++) {
+            System.out.print(i + " ");
+        }
+    }
+}
